@@ -257,7 +257,7 @@ void lsh_loop(void) {
   char **args;
   int status;
   do {
-    printf("> ");
+    printf(" Amr & Amr > ");
     line = lsh_read_line();
     add_history(line);
     args = lsh_split_line(line);
